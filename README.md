@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<h1 align="center">AIOStreams</h1>
+<h1 align="center">AIOStreams With Plex</h1>
 
 <p align="center">
   <strong>One addon for all your sources, and the apps to watch them in.</strong>
